@@ -84,7 +84,10 @@ ISI UNDANGAN
 
         <div class="couple">
           <div class="person">
-            <img src="aab7e68f9111bf68c58b63eaab86de84-fotor-bg-remover-2026061801243.png" alt="Prima" />
+            <img
+              src="aab7e68f9111bf68c58b63eaab86de84-fotor-bg-remover-2026061801243.png"
+              alt="Prima"
+            />
 
             <h3>nama kamu</h3>
 
@@ -94,11 +97,14 @@ ISI UNDANGAN
           <div class="heart">♥</div>
 
           <div class="person">
-            <img src="2d8cb78e996c215be7e27f25752ad580-fotor-bg-remover-2026061801330.png" alt="Ayu" />
+            <img
+              src="2d8cb78e996c215be7e27f25752ad580-fotor-bg-remover-2026061801330.png"
+              alt="Ayu"
+            />
 
             <h3>nama aku</h3>
 
-            <p>orang tua aku </p>
+            <p>orang tua aku</p>
           </div>
         </div>
       </section>
@@ -197,39 +203,40 @@ ISI UNDANGAN
 
       <!-- Galeri -->
 
-     <div class="gallery-title">
-  <h2>Wedding Gallery</h2>
-  <p>Our Beautiful Moments ✨</p>
-</div>
+      <div class="gallery-title">
+        <h2>Wedding Gallery</h2>
+        <p>Our Beautiful Moments ✨</p>
+      </div>
 
-<div class="slider">
-  <div class="slides">
-    <img src="galeri1.png">
-    <img src="galeri2.jpg">
-    <img src="galeri3.jpg">
-    <img src="galeri4.jpg">
-    <img src="galeri5.jpg">
-  </div>
-</div>
+      <div class="slider">
+        <div class="slides">
+          <img src="galeri1.jpeg" />
+          <img src="galeri2.jpg" />
+          <img src="galeri3.jpg" />
+          <img src="galeri4.jpg" />
+          <img src="galeri5.jpg" />
+        </div>
+      </div>
 
-   <section class="scene s4">
-  <div class="content rsvp-box">
+      <section class="scene s4">
+        <div class="content rsvp-box">
+          <h2>Send Blessing 💌</h2>
 
-    <h2>Send Blessing 💌</h2>
+          <input id="name" type="text" placeholder="Nama kamu" />
 
-    <input id="name" type="text" placeholder="Nama kamu">
+          <select id="att">
+            <option value="Hadir">Hadir</option>
+            <option value="Tidak Hadir">Tidak Hadir</option>
+          </select>
 
-    <select id="att">
-      <option value="Hadir">Hadir</option>
-      <option value="Tidak Hadir">Tidak Hadir</option>
-    </select>
+          <textarea
+            id="msg"
+            placeholder="Ucapan & doa untuk pengantin"
+          ></textarea>
 
-    <textarea id="msg" placeholder="Ucapan & doa untuk pengantin"></textarea>
-
-    <button onclick="sendRSVP()">Kirim WhatsApp 💖</button>
-
-  </div>
-</section>
+          <button onclick="sendRSVP()">Kirim WhatsApp 💖</button>
+        </div>
+      </section>
 
       <!-- Amplop -->
 
@@ -264,13 +271,11 @@ ISI UNDANGAN
     <script src="script.js"></script>
 
     <div class="popup" id="popup">
-  <div class="popup-box">
-    <h2>💖 Thank You</h2>
-    <p>Your blessing has been received ✨</p>
-    <button onclick="closePopup()">Close</button>
-  </div>
-</div>
-
+      <div class="popup-box">
+        <h2>💖 Thank You</h2>
+        <p>Your blessing has been received ✨</p>
+        <button onclick="closePopup()">Close</button>
+      </div>
+    </div>
   </body>
 </html>
-
